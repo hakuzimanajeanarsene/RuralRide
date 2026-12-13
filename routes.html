@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Search rural transport routes in Rwanda and estimate your fare.">
+  <title>Routes &amp; Fares | RuralRide Rwanda</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img class="logo-img" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148"><span class="brand-text">Rural<span>Ride</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html" class="active">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-sep auth-guest" aria-hidden="true"></li>
+          <li class="auth-guest"><a href="register.html">Register</a></li>
+          <li class="auth-guest"><a href="login.html">Login</a></li>
+          <li class="auth-user" hidden><a href="dashboard.html">Dashboard</a></li>
+          <li class="auth-user" hidden><a href="login.html" id="logoutLink">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container banner-flex"><div>
+        <h1>Routes &amp; Fares</h1>
+        <p>Search rural transport options and estimate the cost of your trip.</p>
+      </div><img class="banner-img" src="images/banner.jpg" alt="Express Logistic banner" width="206" height="148"></div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-box">
+          <h2>🔍 Route Finder</h2>
+          <div class="filter-row">
+            <div>
+              <label for="searchInput">Search place</label>
+              <input type="search" id="searchInput" placeholder="e.g. Huye, Kibeho, Nyanza">
+            </div>
+            <div>
+              <label for="districtFilter">District</label>
+              <select id="districtFilter"><option value="all">All districts</option></select>
+            </div>
+            <div>
+              <label for="typeFilter">Vehicle type</label>
+              <select id="typeFilter">
+                <option value="all">All types</option>
+                <option value="bus">Minibus</option>
+                <option value="van">Shared van</option>
+                <option value="moto">Moto-taxi</option>
+                <option value="bike">Bicycle taxi</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-green" id="resetFilters">Reset</button>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite"></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Route</th><th>District</th><th>Vehicle</th><th>Distance</th><th>Time</th><th>Frequency</th><th>Fare</th></tr>
+              </thead>
+              <tbody id="routeBody"></tbody>
+            </table>
+          </div>
+          <p style="margin-top:14px;color:var(--muted);font-size:.85rem">* Routes and fares are sample data for demonstration. Real services may differ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Plan your budget</span>
+          <h2>Why check the fare first?</h2>
+          <figure class="bus-figure inline left"><img src="images/bus.jpg" alt="Yellow rural passenger bus" width="213" height="148"></figure>
+          <p>Knowing the expected price helps passengers avoid overcharging and plan their money before travelling, especially when carrying goods or travelling with family.</p>
+          <ul class="check-list">
+            <li>Enter distance in kilometres</li>
+            <li>Choose the vehicle type</li>
+            <li>Add the number of passengers</li>
+          </ul>
+        </div>
+        <div class="tool-box">
+          <h2>🧮 Fare Calculator</h2>
+          <form id="calcForm" novalidate>
+            <div class="form-group">
+              <label for="distance">Distance (km)</label>
+              <input type="number" id="distance" min="1" step="0.5" placeholder="e.g. 20">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="vehicle">Vehicle</label>
+                <select id="vehicle">
+                  <option value="bus">Minibus</option>
+                  <option value="van">Shared van</option>
+                  <option value="moto">Moto-taxi</option>
+                  <option value="bike">Bicycle taxi</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="passengers">Passengers</label>
+                <input type="number" id="passengers" min="1" value="1">
+              </div>
+            </div>
+            <button type="submit" class="btn">Calculate Fare</button>
+          </form>
+          <div class="calc-result" id="calcResult" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="logo-img footer-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+        <h4>RuralRide Rwanda</h4>
+        <p>A student web development project by DTS-Huye Campus that addresses poor transport in rural Rwanda through technology.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Huye, Southern Province</li>
+          <li>📧 info@ruralride.example</li>
+          <li>📞 +250 780 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RuralRide Rwanda • DTS-Huye Campus Final Project</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

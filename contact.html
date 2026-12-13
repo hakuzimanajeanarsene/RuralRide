@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact RuralRide Rwanda, report a transport problem and read frequently asked questions.">
+  <title>Contact Us | RuralRide Rwanda</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img class="logo-img" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148"><span class="brand-text">Rural<span>Ride</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+          <li class="nav-sep auth-guest" aria-hidden="true"></li>
+          <li class="auth-guest"><a href="register.html">Register</a></li>
+          <li class="auth-guest"><a href="login.html">Login</a></li>
+          <li class="auth-user" hidden><a href="dashboard.html">Dashboard</a></li>
+          <li class="auth-user" hidden><a href="login.html" id="logoutLink">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container banner-flex"><div>
+        <h1>Contact &amp; Report a Problem</h1>
+        <p>Your voice helps improve rural transport. Tell us what is happening in your area.</p>
+      </div><img class="banner-img" src="images/banner.jpg" alt="Express Logistic banner" width="206" height="148"></div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start">
+        <div class="tool-box">
+          <h2>📢 Send a Report</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Full name *</label>
+              <input type="text" id="fullName" placeholder="Your full name">
+              <p class="error-msg">Please enter at least 3 characters.</p>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone number *</label>
+                <input type="tel" id="phone" placeholder="0788 000 000">
+                <p class="error-msg">Enter a valid Rwandan number (e.g. 0788123456).</p>
+              </div>
+              <div class="form-group">
+                <label for="email">Email (optional)</label>
+                <input type="email" id="email" placeholder="you@example.com">
+                <p class="error-msg">Please enter a valid email address.</p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="topic">Topic *</label>
+              <select id="topic">
+                <option value="">-- Select a topic --</option>
+                <option>Bad road condition</option>
+                <option>No transport available</option>
+                <option>High or unfair fares</option>
+                <option>Safety concern</option>
+                <option>Suggest a new route</option>
+                <option>Other</option>
+              </select>
+              <p class="error-msg">Please select a topic.</p>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" placeholder="Describe the problem and the location (village, sector, district)..."></textarea>
+              <p class="error-msg">Please write at least 15 characters.</p>
+            </div>
+            <button type="submit" class="btn">Submit Report</button>
+            <div class="form-success" id="formSuccess" role="status"></div>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <article class="card"><h3>📍 Location</h3><p>DTS-Huye Campus, Huye District, Southern Province, Rwanda</p></article>
+          <article class="card"><h3>📧 Email</h3><p>info@ruralride.example</p></article>
+          <article class="card"><h3>📞 Phone / WhatsApp</h3><p>+250 780 000 000</p></article>
+          <article class="card"><h3>🕒 Working hours</h3><p>Monday – Saturday, 8:00 AM – 6:00 PM</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container" style="max-width:820px">
+        <div class="section-title">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Is RuralRide free to use?</button>
+          <div class="faq-a"><p>Yes. All features of the website are free for everyone.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Are the fares shown official?</button>
+          <div class="faq-a"><p>The fares are estimates meant to help you plan. Actual prices can vary depending on the operator, road conditions and fuel prices.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">How can I suggest a new route?</button>
+          <div class="faq-a"><p>Use the report form above and choose "Suggest a new route" as the topic, then describe the start point and destination.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Does it work on a basic smartphone?</button>
+          <div class="faq-a"><p>Yes. The website is lightweight and responsive, so it works on phones, tablets and computers.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What happens after I submit a report?</button>
+          <div class="faq-a"><p>In this student prototype the form shows a confirmation message. In a full version, reports would be sent to local transport and district officials.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="logo-img footer-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+        <h4>RuralRide Rwanda</h4>
+        <p>A student web development project by DTS-Huye Campus that addresses poor transport in rural Rwanda through technology.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Huye, Southern Province</li>
+          <li>📧 info@ruralride.example</li>
+          <li>📞 +250 780 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RuralRide Rwanda • DTS-Huye Campus Final Project</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

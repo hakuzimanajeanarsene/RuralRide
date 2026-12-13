@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Understand the problem of poor rural transport in Rwanda and how RuralRide proposes to solve it.">
+  <title>About Us | RuralRide Rwanda</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img class="logo-img" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148"><span class="brand-text">Rural<span>Ride</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-sep auth-guest" aria-hidden="true"></li>
+          <li class="auth-guest"><a href="register.html">Register</a></li>
+          <li class="auth-guest"><a href="login.html">Login</a></li>
+          <li class="auth-user" hidden><a href="dashboard.html">Dashboard</a></li>
+          <li class="auth-user" hidden><a href="login.html" id="logoutLink">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container banner-flex"><div>
+        <h1>About Us</h1>
+        <p>The problem we are solving: poor rural transport, and how RuralRide helps.</p>
+      </div><img class="banner-img" src="images/banner.jpg" alt="Express Logistic banner" width="206" height="148"></div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article>
+          <span class="eyebrow">Problem Statement</span>
+          <h2>Why can't rural communities move easily?</h2>
+          <p>In many rural areas of Rwanda, people depend on few vehicles, long walking distances and roads that become difficult during the rainy season. Information about when and where transport is available, and how much it should cost, is hard to find.</p>
+          <p>As a result, farmers struggle to sell produce, students arrive late or miss school, and patients delay medical care.</p>
+          <ul class="check-list">
+            <li><strong>Where:</strong> Villages and sectors far from main roads and town centres, across the Southern, Western, Northern and Eastern provinces.</li>
+            <li><strong>Who is affected:</strong> Farmers, students, patients, women, elderly people, small traders and young job seekers.</li>
+          </ul>
+        </article>
+        <aside class="card">
+          <figure class="bus-figure inline"><img src="images/bus.jpg" alt="Yellow rural passenger bus" width="213" height="148"></figure>
+          <h3>Main Causes</h3>
+          <ul class="check-list">
+            <li>Few vehicles serving remote routes</li>
+            <li>Poor or unpaved roads, especially in rain</li>
+            <li>No central source of schedule or fare information</li>
+            <li>Inconsistent and sometimes high fares</li>
+            <li>Low income limits the ability to pay for transport</li>
+            <li>Limited ways to report problems to decision makers</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Real Impact</span>
+          <h2>Who suffers and how?</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card"><div class="icon">🌾</div><h3>Farmers</h3><p>Fresh produce spoils before reaching the market, reducing income.</p></article>
+          <article class="card"><div class="icon">🎓</div><h3>Students</h3><p>Long walks cause tiredness, lateness and sometimes school dropout.</p></article>
+          <article class="card"><div class="icon">🏥</div><h3>Patients</h3><p>Delayed access to health centres can turn simple illnesses into emergencies.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Current Efforts vs Our Solution</span>
+          <h2>What exists and what is missing</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Area</th><th>Current approach</th><th>Gap</th><th>RuralRide solution</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Finding transport</td><td>Asking neighbours or waiting at roadside</td><td>No reliable information</td><td>Searchable route finder</td></tr>
+              <tr><td>Fares</td><td>Negotiated on the spot</td><td>Risk of overcharging</td><td>Fare calculator estimate</td></tr>
+              <tr><td>Road &amp; service problems</td><td>Verbal reports to local leaders</td><td>Slow, not recorded</td><td>Online problem-report form</td></tr>
+              <tr><td>Awareness</td><td>Word of mouth</td><td>Many people unaware of options</td><td>Free public website</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Proposed Solution</span>
+          <h2>A free website for rural mobility</h2>
+          <p>RuralRide Rwanda is a mobile-friendly website that gathers transport information in one place and gives communities a voice. It is simple enough to work on any basic smartphone browser.</p>
+          <a href="routes.html" class="btn btn-green">Try the Route Finder</a>
+        </div>
+        <ul class="check-list">
+          <li>Route search with district and vehicle filters</li>
+          <li>Fare calculator for fair-price planning</li>
+          <li>Problem reporting with form validation</li>
+          <li>FAQ with practical travel advice</li>
+          <li>Responsive design for phones, tablets and computers</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="logo-img footer-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+        <h4>RuralRide Rwanda</h4>
+        <p>A student web development project by DTS-Huye Campus that addresses poor transport in rural Rwanda through technology.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Huye, Southern Province</li>
+          <li>📧 info@ruralride.example</li>
+          <li>📞 +250 780 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RuralRide Rwanda • DTS-Huye Campus Final Project</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

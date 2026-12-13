@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your RuralRide Rwanda account.">
+  <title>Register | RuralRide Rwanda</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img class="logo-img" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148"><span class="brand-text">Rural<span>Ride</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-sep auth-guest" aria-hidden="true"></li>
+          <li class="auth-guest"><a href="register.html" class="active">Register</a></li>
+          <li class="auth-guest"><a href="login.html">Login</a></li>
+          <li class="auth-user" hidden><a href="dashboard.html">Dashboard</a></li>
+          <li class="auth-user" hidden><a href="login.html" id="logoutLink">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="container auth-wrap">
+        <aside class="auth-side">
+          <img class="logo-img auth-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;align-self:flex-start">Join the community</span>
+          <h2>Create your RuralRide account</h2>
+          <p>Register to manage your profile and stay connected with transport updates in your area.</p>
+          <ul class="check-list">
+            <li>Free and quick to set up</li>
+            <li>Update your details any time</li>
+            <li>Help improve rural transport</li>
+          </ul>
+        </aside>
+        <div class="auth-card">
+          <h2>Register</h2>
+          <form id="registerForm" novalidate>
+            <div class="form-group">
+              <label for="regName">Full name *</label>
+              <input type="text" id="regName" placeholder="Your full name" autocomplete="name">
+              <p class="error-msg">Please enter at least 3 characters.</p>
+            </div>
+            <div class="form-group">
+              <label for="regEmail">Email *</label>
+              <input type="email" id="regEmail" placeholder="you@example.com" autocomplete="email">
+              <p class="error-msg">Enter a valid email address.</p>
+            </div>
+            <div class="form-group">
+              <label for="regPhone">Phone number *</label>
+              <input type="tel" id="regPhone" placeholder="0788 000 000" autocomplete="tel">
+              <p class="error-msg">Enter a valid Rwandan number (e.g. 0788123456).</p>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regPassword">Password *</label>
+                <input type="password" id="regPassword" placeholder="Min 6 characters" autocomplete="new-password">
+                <p class="error-msg">Use 6+ characters with letters and numbers.</p>
+              </div>
+              <div class="form-group">
+                <label for="regConfirm">Confirm password *</label>
+                <input type="password" id="regConfirm" placeholder="Repeat password" autocomplete="new-password">
+                <p class="error-msg">Passwords do not match.</p>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-block">Create Account</button>
+            <div class="form-success" id="regSuccess" role="status"></div>
+          </form>
+          <p class="switch">Already have an account? <a href="login.html"><strong>Login</strong></a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="logo-img footer-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+        <h4>RuralRide Rwanda</h4>
+        <p>A student web development project by DTS-Huye Campus that addresses poor transport in rural Rwanda through technology.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Huye, Southern Province</li>
+          <li>📧 info@ruralride.example</li>
+          <li>📞 +250 780 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RuralRide Rwanda • DTS-Huye Campus Final Project</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

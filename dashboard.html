@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your profile and users.">
+  <title>Dashboard | RuralRide Rwanda</title>
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand"><img class="logo-img" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148"><span class="brand-text">Rural<span>Ride</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li class="nav-sep auth-guest" aria-hidden="true"></li>
+          <li class="auth-guest"><a href="register.html">Register</a></li>
+          <li class="auth-guest"><a href="login.html">Login</a></li>
+          <li class="auth-user" hidden><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li class="auth-user" hidden><a href="login.html" id="logoutLink">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="dashboardPage">
+      <section class="dash-head">
+        <div class="container">
+          <h1>Welcome, <span id="welcomeName">friend</span> 👋</h1>
+          <p>Account type: <span class="badge" id="roleLabel">Member</span></p>
+        </div>
+      </section>
+
+      <section class="dash-body">
+        <div class="container">
+          <div class="dash-grid">
+            <article class="panel accent">
+              <h3>👤 My Profile</h3>
+              <p class="hint" style="margin-bottom:16px">Member since <span id="memberSince"></span></p>
+              <form id="profileForm" novalidate>
+                <div class="form-group">
+                  <label for="pfName">Full name</label>
+                  <input type="text" id="pfName">
+                  <p class="error-msg">Please enter at least 3 characters.</p>
+                </div>
+                <div class="form-group">
+                  <label for="pfEmail">Email</label>
+                  <input type="email" id="pfEmail">
+                  <p class="error-msg">Enter a valid email address.</p>
+                </div>
+                <div class="form-group">
+                  <label for="pfPhone">Phone</label>
+                  <input type="tel" id="pfPhone">
+                  <p class="error-msg">Enter a valid Rwandan number.</p>
+                </div>
+                <div class="form-group">
+                  <label for="pfPassword">New password</label>
+                  <input type="password" id="pfPassword" placeholder="Leave empty to keep current" autocomplete="new-password">
+                  <p class="error-msg">Use 6+ characters with letters and numbers.</p>
+                </div>
+                <button type="submit" class="btn btn-green">Save Changes</button>
+              </form>
+            </article>
+
+            <article class="panel" id="adminSection" hidden>
+              <h3>🛠️ User Management (Admin)</h3>
+              <div class="mini-stats">
+                <div class="mini-stat"><strong id="statTotal">0</strong><span>Total users</span></div>
+                <div class="mini-stat"><strong id="statAdmins">0</strong><span>Admins</span></div>
+                <div class="mini-stat"><strong id="statMembers">0</strong><span>Members</span></div>
+              </div>
+              <div class="toolbar">
+                <input type="search" id="userSearch" placeholder="Search by name, email or phone">
+                <button type="button" class="btn" id="addUserBtn">+ Add User</button>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Role</th><th>Joined</th><th>Actions</th></tr></thead>
+                  <tbody id="userBody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <dialog id="userDialog">
+        <h2 id="dialogTitle">Add new user</h2>
+        <form id="userForm" novalidate>
+          <input type="hidden" id="ufId">
+          <div class="form-group">
+            <label for="ufName">Full name</label>
+            <input type="text" id="ufName">
+            <p class="error-msg">Please enter at least 3 characters.</p>
+          </div>
+          <div class="form-group">
+            <label for="ufEmail">Email</label>
+            <input type="email" id="ufEmail">
+            <p class="error-msg">Enter a valid email address.</p>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ufPhone">Phone</label>
+              <input type="tel" id="ufPhone">
+              <p class="error-msg">Enter a valid Rwandan number.</p>
+            </div>
+            <div class="form-group">
+              <label for="ufRole">Role</label>
+              <select id="ufRole"><option value="member">Member</option><option value="admin">Admin</option></select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="ufPassword">Password</label>
+            <input type="password" id="ufPassword" autocomplete="new-password">
+            <p class="hint" id="pwHint"></p>
+            <p class="error-msg">Use 6+ characters with letters and numbers.</p>
+          </div>
+          <div class="dialog-actions">
+            <button type="button" class="btn btn-light" id="cancelDialog">Cancel</button>
+            <button type="submit" class="btn btn-green">Save</button>
+          </div>
+        </form>
+      </dialog>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="logo-img footer-logo" src="images/logo.jpg" alt="Express Logistic logo" width="206" height="148">
+        <h4>RuralRide Rwanda</h4>
+        <p>A student web development project by DTS-Huye Campus that addresses poor transport in rural Rwanda through technology.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="routes.html">Routes &amp; Fares</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Huye, Southern Province</li>
+          <li>📧 info@ruralride.example</li>
+          <li>📞 +250 780 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 RuralRide Rwanda • DTS-Huye Campus Final Project</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
