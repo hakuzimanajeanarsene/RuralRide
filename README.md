@@ -4,8 +4,8 @@
 
 DTS-Huye Campus — Web Development Final Project (HTML5 • CSS3 • JavaScript • Git • GitHub • Vercel)
 
-- **Live website:** `https://YOUR-PROJECT.vercel.app` ← replace after deployment
-- **GitHub repository:** `https://github.com/YOUR-USERNAME/RuralRide-Rwanda` ← replace after upload
+- **Live website:** `https://ruralride.vercel.app` ← replace after deployment
+- **GitHub repository:** `https://github.com/hakuzimanajeanarsene/RuralRide-Rwanda` ← replace after upload
 - **Student:** YOUR NAME
 
 ---
@@ -77,3 +77,4 @@ Routes and fares are **sample data** used for demonstration and are not official
 Real-time data from transport operators, maps, Kinyarwanda language, SMS/USSD access for phones without internet, a database for stored reports.
 
 © 2026 RuralRide Rwanda — DTS-Huye Campus
+
