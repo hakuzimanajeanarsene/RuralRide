@@ -1,11 +1,12 @@
-# 🚌 RuralRide Rwanda
+# 🚌 RuralRide 
 
 **Solving poor rural transport in Rwanda through a simple, free website.**
 
 DTS-Huye Campus — Web Development Final Project (HTML5 • CSS3 • JavaScript • Git • GitHub • Vercel)
 
-- **Live website:** `https://ruralride.vercel.app` ← replace after deployment
-- **GitHub repository:** `https://github.com/hakuzimanajeanarsene/RuralRide-Rwanda` 
+- **Live website:** `https://ruralride.vercel.app`  https://ruralride.vercel.app,
+- **GitHub repository:** `https://github.com/hakuzimanajeanarsene/RuralRide`
+HAKUZIMANA JEAN ARSENE  
 
 
 
