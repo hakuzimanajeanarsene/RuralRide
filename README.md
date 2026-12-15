@@ -5,10 +5,9 @@
 DTS-Huye Campus — Web Development Final Project (HTML5 • CSS3 • JavaScript • Git • GitHub • Vercel)
 
 - **Live website:** `https://ruralride.vercel.app` ← replace after deployment
-- **GitHub repository:** `https://github.com/hakuzimanajeanarsene/RuralRide-Rwanda` ← replace after upload
-- **Student:** YOUR NAME
+- **GitHub repository:** `https://github.com/hakuzimanajeanarsene/RuralRide-Rwanda` 
 
----
+
 
 ## 1. The Problem
 In many rural areas of Rwanda, people struggle to travel because of few vehicles, poor roads, unclear fares and no central source of transport information. Farmers lose produce, students arrive late, and patients delay medical care.
